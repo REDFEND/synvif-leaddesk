@@ -4,6 +4,8 @@
 
 A small business can lose time sorting enquiries and drafting the same replies. LeadDesk validates incoming leads, catches duplicates, assigns priority, drafts French responses and presents them in a human-review queue. Nothing is sent automatically.
 
+**[Open the interactive browser demo](https://redfend.github.io/synvif-leaddesk/dashboard/)** (no download required). Sample data only; approvals are local and no messages are sent. The hosted version was checked for search, approval, reload persistence and reset on 25 December 2026.
+
 ![Local approval dashboard](evidence/desktop.png)
 
 ## Run the demo
@@ -26,7 +28,7 @@ A small business can lose time sorting enquiries and drafting the same replies. 
 
 - [Actual n8n engine execution evidence](evidence/n8n-execution-proof.json): 8/8 nodes succeeded on the official n8n 2.50.16 runtime on 24 December 2026. The exported queue matched the checked fixture exactly.
 - [Exact Code-node test results](evidence/test-green.log): 14/14 checks passed. This is separate from the n8n engine run.
-- Previous local Chrome verification: 35/35 controls, desktop/mobile layout, no page HTTP(S) requests. [Mobile preview](evidence/mobile.png).
+- [Previous local Chrome verification](evidence/browser-verification.json): 35/35 controls, desktop/mobile layout, no page HTTP(S) requests during local-file testing. [Mobile preview](evidence/mobile.png).
 
 ## Architecture
 
