@@ -1,0 +1,81 @@
+{
+  "mode": "cli",
+  "status": "success",
+  "finished": true,
+  "started_at": "2026-12-24T21:44:14.995Z",
+  "stopped_at": "2026-12-24T21:44:16.544Z",
+  "workflow_imported": true,
+  "workflow_active_in_export": false,
+  "nodes": [
+    {
+      "name": "Manual Trigger",
+      "status": "success",
+      "execution_time_ms": 1
+    },
+    {
+      "name": "Synthetic lead intake",
+      "status": "success",
+      "execution_time_ms": 1485
+    },
+    {
+      "name": "Validate & normalize",
+      "status": "success",
+      "execution_time_ms": 19
+    },
+    {
+      "name": "Deduplicate per tenant",
+      "status": "success",
+      "execution_time_ms": 7
+    },
+    {
+      "name": "Classify lead",
+      "status": "success",
+      "execution_time_ms": 12
+    },
+    {
+      "name": "Draft FR response",
+      "status": "success",
+      "execution_time_ms": 8
+    },
+    {
+      "name": "Manager queue & alert simulation",
+      "status": "success",
+      "execution_time_ms": 5
+    },
+    {
+      "name": "Export queue JSON",
+      "status": "success",
+      "execution_time_ms": 5
+    }
+  ],
+  "runtime": {
+    "exit_code": 0,
+    "seconds": 14.908,
+    "runtime": "n8n 2.50.16 official npm package, isolated cloud home, Node loopback-only process guard (not kernel namespace)",
+    "network": "No external nodes; telemetry disabled; non-loopback Node outbound guard",
+    "pull": "not-applicable",
+    "host_mount": "cloud project only, original workflow unchanged",
+    "auto_remove": false,
+    "native_sqlite": "official sqlite3 5.1.7 N-API v6 Linux x64 prebuild"
+  },
+  "stats": {
+    "received": 18,
+    "accepted": 11,
+    "rejected": 5,
+    "duplicates": 2,
+    "high": 3,
+    "normal": 6,
+    "low": 2
+  },
+  "actual_output_semantically_equal_verified_output": true,
+  "same_canonical_json_bytes": true,
+  "canonical_json_sha256": "56a6568fcba03a672d10e66cadc172d6dc687275a74dc1822556f04c61afff07",
+  "simulation_match": true,
+  "simulated_high_notifications": 3,
+  "simulated_review_reminders": 2,
+  "sent_count": 0,
+  "workflow_sha256": "a22cdb1a267bd8ecb808fdeed7c690e61cc743b6c1ef2b9e2421f855f102cac1",
+  "output_json_sha256": "d16a4bd307217a80c7eaae86e389d87350a3541d387e373f73037a3cc879f2ff",
+  "simulation_json_sha256": "c7daf28a35e43c41402c72328f783186020ff420531e7f21def117885d5f3ca6",
+  "warning": "Python task runner unavailable (expected, only JavaScript nodes used)"
+}

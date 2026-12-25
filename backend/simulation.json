@@ -1,0 +1,50 @@
+{
+  "mode": "SIMULATION_ONLY",
+  "as_of": "2026-12-24T18:00:00.000Z",
+  "sent_count": 0,
+  "high_notifications": [
+    {
+      "id": "L-002",
+      "tenant_id": "atelier-nord",
+      "recipient": "manager_queue",
+      "state": "SIMULATED_ONLY",
+      "kind": "priority_review",
+      "reason": "Signalement de panne, blocage ou paiement indisponible : examen prioritaire."
+    },
+    {
+      "id": "L-008",
+      "tenant_id": "studio-rivage",
+      "recipient": "manager_queue",
+      "state": "SIMULATED_ONLY",
+      "kind": "priority_review",
+      "reason": "Signal d’urgence explicite : examen prioritaire."
+    },
+    {
+      "id": "L-010",
+      "tenant_id": "studio-rivage",
+      "recipient": "manager_queue",
+      "state": "SIMULATED_ONLY",
+      "kind": "priority_review",
+      "reason": "Signalement de panne, blocage ou paiement indisponible : examen prioritaire."
+    }
+  ],
+  "review_reminders": [
+    {
+      "id": "L-005",
+      "tenant_id": "atelier-nord",
+      "recipient": "manager_queue",
+      "state": "SIMULATED_ONLY",
+      "kind": "pending_24h",
+      "due_at": "2026-12-24T10:00:00.000Z"
+    },
+    {
+      "id": "L-006",
+      "tenant_id": "atelier-nord",
+      "recipient": "manager_queue",
+      "state": "SIMULATED_ONLY",
+      "kind": "pending_24h",
+      "due_at": "2026-12-24T11:00:00.000Z"
+    }
+  ],
+  "note": "Would queue a manager task only; no notification, reply, email or CRM call was sent."
+}

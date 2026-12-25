@@ -1,0 +1,107 @@
+﻿{
+    "engine":  "Chrome headless, fresh local profile",
+    "passed":  [
+                   "Local file loads valid workflow contract",
+                   "Four derived tenant stats",
+                   "Initial tenant isolated",
+                   "Sample inbox includes a testable lead",
+                   "Search empty result",
+                   "Clearing search restores queue",
+                   "Priority filter works",
+                   "Category filter works",
+                   "desktop dimensions and no horizontal overflow",
+                   "mobile dimensions and no horizontal overflow",
+                   "Blank draft cannot be approved",
+                   "Keyboard approves edited draft locally",
+                   "Audit records local approval",
+                   "Approved draft and audit survive reload when localStorage is available",
+                   "Approved status filter",
+                   "Reopen returns approved item to pending",
+                   "Keyboard opens rejection dialog",
+                   "Rejection requires a reason",
+                   "Escape closes rejection dialog",
+                   "Reject updates current state and audit locally",
+                   "Other tenant cannot see decision history or opposite leads",
+                   "Shared ID stays pending in other tenant",
+                   "Untrusted sender instructions shown only as source text",
+                   "Invalid JSON shape fails safely without replacing data",
+                   "Valid local JSON file imported",
+                   "Imported markup rendered as text, not executable DOM",
+                   "Reset restores embedded dataset",
+                   "320px no horizontal overflow",
+                   "375px no horizontal overflow",
+                   "640px no horizontal overflow",
+                   "768px no horizontal overflow",
+                   "1024px no horizontal overflow",
+                   "1920px no horizontal overflow",
+                   "No JS or console errors",
+                   "No page network HTTP(S) requests"
+               ],
+    "errors":  [
+
+               ],
+    "version":  "Chrome/159.0.8154.113",
+    "sourceStats":  {
+                        "received":  18,
+                        "accepted":  11,
+                        "rejected":  5,
+                        "duplicates":  2,
+                        "high":  3,
+                        "normal":  6,
+                        "low":  2
+                    },
+    "generated_at":  "2026-12-24T18:00:00.000Z",
+    "localStorage":  true,
+    "layout320":  {
+                      "width":  320,
+                      "client":  320,
+                      "scroll":  320,
+                      "over":  [
+
+                               ]
+                  },
+    "layout375":  {
+                      "width":  375,
+                      "client":  375,
+                      "scroll":  375,
+                      "over":  [
+
+                               ]
+                  },
+    "layout640":  {
+                      "width":  640,
+                      "client":  640,
+                      "scroll":  640,
+                      "over":  [
+
+                               ]
+                  },
+    "layout768":  {
+                      "width":  768,
+                      "client":  768,
+                      "scroll":  768,
+                      "over":  [
+
+                               ]
+                  },
+    "layout1024":  {
+                       "width":  1024,
+                       "client":  1024,
+                       "scroll":  1024,
+                       "over":  [
+
+                                ]
+                   },
+    "layout1920":  {
+                       "width":  1920,
+                       "client":  1920,
+                       "scroll":  1920,
+                       "over":  [
+
+                                ]
+                   },
+    "consoleErrors":  [
+
+                      ],
+    "result":  "PASS"
+}

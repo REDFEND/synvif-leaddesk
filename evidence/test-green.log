@@ -1,0 +1,16 @@
+PASS Predeclared fixture counts and all accepted category/priority values
+PASS Predeclared rejects and tenant-scoped duplicates, exact order and references
+PASS Actual final schema contract with pending-only status and French drafts
+PASS No communication: deterministic manager simulation matches fixture, all simulated only
+PASS Cross-tenant duplicate fingerprint and shared id both accepted
+PASS Normalization handles whitespace, case-insensitive email and different source
+PASS Duplicate id reservation also rejects conflicting later reuse
+PASS Invalid and non-calendar timestamps fail closed
+PASS Invalid email and invalid type rejected; strings not coerced
+PASS Absent optional company/contact becomes safe label and neutral salutation
+PASS Negated urgency avoids automatic high classification; strong outage still high
+PASS Injection-like text is data, never followed or copied into draft
+PASS Empty intake explicit zero report, malformed envelope fails closed
+PASS Fixture input node contains exact authorized synthetic fixture; no sending nodes
+14/14 passed
+Wrote output.json and simulation.json from exact Code-node execution.

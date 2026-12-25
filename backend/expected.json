@@ -1,0 +1,118 @@
+{
+  "received": 18,
+  "accepted": 11,
+  "rejected": 5,
+  "duplicates": 2,
+  "high": 3,
+  "normal": 6,
+  "low": 2,
+  "acceptedRows": [
+    [
+      "atelier-nord",
+      "L-001",
+      "normal",
+      "quote"
+    ],
+    [
+      "atelier-nord",
+      "L-002",
+      "high",
+      "support"
+    ],
+    [
+      "atelier-nord",
+      "L-005",
+      "low",
+      "other"
+    ],
+    [
+      "atelier-nord",
+      "L-006",
+      "normal",
+      "support"
+    ],
+    [
+      "atelier-nord",
+      "L-007",
+      "normal",
+      "other"
+    ],
+    [
+      "studio-rivage",
+      "L-001",
+      "normal",
+      "quote"
+    ],
+    [
+      "studio-rivage",
+      "L-008",
+      "high",
+      "quote"
+    ],
+    [
+      "studio-rivage",
+      "L-010",
+      "high",
+      "support"
+    ],
+    [
+      "studio-rivage",
+      "L-012",
+      "low",
+      "other"
+    ],
+    [
+      "studio-rivage",
+      "L-014",
+      "normal",
+      "quote"
+    ],
+    [
+      "studio-rivage",
+      "L-015",
+      "normal",
+      "other"
+    ]
+  ],
+  "rejects": [
+    [
+      "atelier-nord",
+      "L-004",
+      "INVALID_EMAIL"
+    ],
+    [
+      "atelier-nord",
+      "L-002",
+      "ID_CONFLICT"
+    ],
+    [
+      "studio-rivage",
+      "L-009",
+      "INVALID_SOURCE"
+    ],
+    [
+      "studio-rivage",
+      "L-013",
+      "INVALID_RECEIVED_AT"
+    ],
+    [
+      "inconnu",
+      "L-016",
+      "UNKNOWN_TENANT"
+    ]
+  ],
+  "highNotifications": 3,
+  "reviewReminders": 2,
+  "duplicateRows": [
+    [
+      "atelier-nord",
+      "L-003",
+      "L-001"
+    ],
+    [
+      "studio-rivage",
+      "L-011",
+      "L-010"
+    ]
+  ]
+}
